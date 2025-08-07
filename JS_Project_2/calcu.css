@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background-color: hsl(90, 60%, 50%);
+}
+
+.animated-header {
+  color: black;
+  font-size: 36px;
+  font-weight: bold;
+  font-style: italic;
+  font-family: "Courier New", Courier, monospace;
+  letter-spacing: 2px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#Calculator {
+  font-family: sans-serif;
+  background-color: hsl(0, 0%, 40%);
+  border-radius: 15px;
+  max-width: 350px;
+  overflow: hidden;
+}
+
+#display {
+  width: 100%;
+  padding: 20px;
+  font-size: 3rem;
+  text-align: left;
+  border: none;
+  background-color: hsl(196, 40%, 65%);
+  color: white;
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 25px;
+}
+
+button {
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 2rem;
+  color: white;
+  background-color: hsl(196, 40%, 65%);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: hsl(196, 40%, 75%);
+}
+
+button:active {
+  background-color: hsl(196, 40%, 85%);
+}
+.equal-btn {
+  background-color: hsl(39, 100%, 50%);
+}
+
+.equal-btn:hover {
+  background-color: hsl(39, 100%, 60%);
+}
+
+.equal-btn:active {
+  background-color: hsl(39, 100%, 70%);
+}
+
+.operator-btn {
+  background-color: hsl(60, 65%, 50%);
+}
+
+.operator-btn:hover {
+  background-color: hsl(60, 65%, 60%);
+}
+
+.operator-btn:active {
+  background-color: hsl(60, 65%, 70%);
+}

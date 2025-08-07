@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+      body {
+        background-color: cornsilk;
+      }
+      h1 {
+        color: cadetblue;
+        font-style: italic;
+        text-align: center;
+        margin-top: 100px;
+      }
+      form {
+        text-align: center;
+      }
+      form p {
+        font-weight: bold;
+        color: black;
+      }
+
+      p {
+        text-align: center;
+      }
+
+      input[type="button"] {
+        background-color: cadetblue;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        padding: 5px;
+        margin: 2px;
+        border: none;
+      }
+
+      input [type="button"] :hover {
+        background-color: #5f9ea0;
+      }
+
+      #Result {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 50px 30px;
+        background-color: white;
+        color: cadetblue;
+        border: 2px solid cadetblue;
+        border-radius: 8px;
+        font-size: 1.2em;
+        font-weight: bold;
+        min-width: 200px;
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My First Project</title>
+  </head>
+  <body>
+    <h1>Calculator</h1>
+
+    <form>
+      <p>1st number : <input type="text" id="firstNumber" /><br /><br /></p>
+      <p>2nd number : <input type="text" id="secondNumber" /><br /><br /></p>
+      <input type="button" onclick="multiplyBy()" value="Multiply" />
+      <input type="button" onclick="divideBy()" value="Divide" />
+      <input type="button" onclick="moduloBy()" value="Modulus" />
+      <input type="button" onclick="subtractionBy()" value="Subtraction" />
+    </form>
+
+    <p>
+      The result is: <br />
+      <span id="Result"></span>
+    </p>
+  </body>
+
+  <script>
+    function multiplyBy() {
+      num1 = document.getElementById("firstNumber").value;
+      num2 = document.getElementById("secondNumber").value;
+      document.getElementById("Result").innerHTML = num1 * num2;
+    }
+
+    function divideBy() {
+      num1 = document.getElementById("firstNumber").value;
+      num2 = document.getElementById("secondNumber").value;
+      document.getElementById("Result").innerHTML = num1 / num2;
+    }
+
+    function moduloBy() {
+      num1 = document.getElementById("firstNumber").value;
+      num2 = document.getElementById("secondNumber").value;
+      document.getElementById("Result").innerHTML = num1 % num2;
+    }
+
+    function subtractionBy() {
+      num1 = document.getElementById("firstNumber").value;
+      num2 = document.getElementById("secondNumber").value;
+      document.getElementById("Result").innerHTML = num1 - num2;
+    }
+  </script>
+</html>
